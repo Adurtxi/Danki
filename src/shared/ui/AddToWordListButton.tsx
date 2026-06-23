@@ -33,7 +33,7 @@ export function AddToWordListButton({
   size = "small",
   fullWidth = false,
   variant = "outlined",
-  label = "Anadir a lista",
+  label = "Añadir a lista",
   trigger = "button",
 }: AddToWordListButtonProps) {
   const queryClient = useQueryClient();

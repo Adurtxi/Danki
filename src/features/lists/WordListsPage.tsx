@@ -97,7 +97,7 @@ export function WordListsPage() {
 
       {!wordListsQuery.isLoading && orderedLists.length === 0 ? (
         <SectionCard>
-          <Typography variant="body1">No hay listas todavia. Usa "Anadir a lista" en Estudio o Tarjetas.</Typography>
+          <Typography variant="body1">No hay listas todavia. Usa "Añadir a lista" en Estudio o Tarjetas.</Typography>
         </SectionCard>
       ) : null}
 

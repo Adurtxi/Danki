@@ -2188,7 +2188,7 @@ export function CardsPage() {
           <AddToWordListButton
             cardId={desktopActionsCard.id}
             trigger="menuItem"
-            label="Anadir a lista"
+            label="Añadir a lista"
           />
         ) : null}
         {desktopActionsCard?.type === "word" ? (
@@ -2339,7 +2339,7 @@ export function CardsPage() {
               cardId={mobileActionsCard.id}
               fullWidth
               variant="outlined"
-              label="Anadir a lista"
+              label="Añadir a lista"
             />
           ) : null}
 
